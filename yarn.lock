@@ -7367,10 +7367,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"immer@npm:^10.0.3":
-  version: 10.0.3
-  resolution: "immer@npm:10.0.3"
-  checksum: 76acabe6f40e752028313762ba477a5d901e57b669f3b8fb406b87b9bb9b14e663a6fbbf5a6d1ab323737dd38f4b2494a4e28002045b88948da8dbf482309f28
+"immer@npm:^11.2.26":
+  version: 11.2.26
+  resolution: "immer@npm:11.2.26"
+  checksum: 072b23d92efd57ac79ea46ebeefdfd54edabdf4121c4d376f45d8cc670be5988c9e57b12d967adb1d9f8bb3c1a6bd0feb9f42ba746ebd82c8875f17c7620061d
   languageName: node
   linkType: hard
 
@@ -9163,7 +9163,7 @@ __metadata:
     fuse.js: 7.0.0
     glob-parent: ^6.0.2
     husky: 8.0.3
-    immer: ^10.0.3
+    immer: ^11.2.26
     normalize-url: ^8.0.0
     normalize.css: 8.0.1
     postcss: 8.4.32
